@@ -41,7 +41,7 @@ fun ListScreen(
                 .padding(padding)
         ) {
             Text(
-                text = "Мой дневник",
+                text = "Дневник с записками",
                 fontSize = 28.sp,
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onBackground,
